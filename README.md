@@ -1,7 +1,7 @@
 # Interactable
 [![Download](https://img.shields.io/badge/BAIXAR-INTERACTABLE-green?style=for-the-badge)](https://github.com/lucasbolachao/Interactable/releases)
 
-![Versão](https://img.shields.io/badge/Versão-0.1.0-blue)
+![Versão](https://img.shields.io/badge/Versão-0.2.0-blue)
 ![Engine](https://img.shields.io/badge/Godot-4.7.2-478CBF)
 ![Plataforma](https://img.shields.io/badge/Plataforma-Windows-0078D6)
 ![Status](https://img.shields.io/badge/Status-Alpha-orange)
@@ -62,7 +62,7 @@ novas interações!
 2. Selecione a versão mais recente disponível.
 3. Localize a seção "Assets".
 4. Baixe o arquivo:
-   Interactable-v0.1.0-Windows-x64.zip
+   Interactable-v0.2.0-Windows-x64.zip
 5. Clique com o botão direito sobre o arquivo baixado.
 6. Selecione a opção "Extrair Tudo".
 7. Abra a pasta extraída.
@@ -145,6 +145,27 @@ acadêmica extensionista com foco em educação,
 tecnologia e acessibilidade.
 
 Desenvolvido por Lucas Antonio Biazzi.
+
+## Histórico de versões
+
+### v0.2.0 — Melhorias visuais e acessibilidade
+
+- Tutorial interativo de boas-vindas.
+- Botão de ajuda durante a partida.
+- Novas animações e efeitos de partículas.
+- Efeito visual de atração magnética.
+- Propagação do fogo entre objetos inflamáveis.
+- Melhorias nas interações e correções de comportamento.
+
+### v0.1.0 — Primeira versão experimental
+
+- Arena sandbox 2D.
+- 14 objetos interativos.
+- Sistema de movimentação e colisões.
+- Interações físicas entre objetos.
+- Sistema de seleção, adição, movimentação e remoção de objetos.
+- Controles de pausa e limpeza da arena.
+- Interface baseada em elementos visuais.
 
 ## Licença
 
