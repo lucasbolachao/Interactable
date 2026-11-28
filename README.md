@@ -10,7 +10,7 @@
 
 ### Windows (64 bits)
 
-1. Acesse a página de Releases deste repositório.
+1. Acesse a página de [Releases](https://github.com/lucasbolachao/Interactable/releases) deste repositório.
 2. Selecione a versão mais recente disponível.
 3. Localize a seção "Assets".
 4. Baixe o arquivo:
@@ -57,3 +57,24 @@ Visite a [wiki](https://github.com/lucasbolachao/Interactable/wiki) para mais in
 - Sistema de seleção, adição, movimentação e remoção de objetos.
 - Controles de pausa e limpeza da arena.
 - Interface baseada em elementos visuais.
+
+## Tecnologias utilizadas
+
+- Godot Engine 4.7.2
+- GDScript
+- Física 2D
+- Sistema de partículas
+- Animações por Tween
+
+## Reportar problemas
+
+Caso encontre algum bug ou tenha sugestões de melhoria,
+utilize a seção Issues deste repositório.
+
+## Créditos
+
+Projeto desenvolvido no contexto de uma atividade
+acadêmica extensionista com foco em educação,
+tecnologia e acessibilidade.
+
+Desenvolvido por Lucas Antonio Biazzi.
