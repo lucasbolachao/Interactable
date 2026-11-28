@@ -20,20 +20,8 @@
 7. Abra a pasta extraída.
 8. Execute o arquivo Interactable.exe.
 
-Não é necessário instalar a Godot ou qualquer
-ambiente de desenvolvimento para jogar.
-
 O Interactable é um jogo portátil e não necessita
 de um instalador.
-
-
-## Sobre o projeto
-
-Interactable é um jogo educativo no estilo sandbox 2D,
-desenvolvido com foco em acessibilidade, experimentação,
-criatividade e estímulo cognitivo.
-
-Visite a wiki para mais informações
 
 ### Requisitos
 
@@ -41,8 +29,13 @@ Visite a wiki para mais informações
 - Mouse para interação com os objetos.
 - Hardware compatível com o renderizador da Godot.
 
-Os requisitos mínimos de hardware ainda estão
-em fase de avaliação.
+## Sobre o projeto
+
+Interactable é um jogo educativo no estilo sandbox 2D,
+desenvolvido com foco em acessibilidade, experimentação,
+criatividade e estímulo cognitivo.
+
+Visite a [wiki](https://github.com/lucasbolachao/Interactable/wiki) para mais informações
 
 ## Histórico de versões
 
